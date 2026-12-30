@@ -1,1 +1,1 @@
-{"version": "1.2.0", "notes": "The big one: imprint voices - build a voice from a short reference recording and render in it, fully offline. The editor gains a waveform with selection cleaning, Delete selection, and a match view, and now opens with gentler cleanup defaults. Also fixes the record window's script bar at small window sizes."}
+{"version": "1.2.1", "notes": "Paperwork update: the box now carries its full third-party notices and license texts (Piper, the Joe voice, ZONOS, Vosk, llama.cpp). No product changes - same PlunderVox as 1.2.0, with its papers in order."}
